@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promised Land Secondary School - Education for a Bright Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="../images/img.jpg" alt="School Logo" class="school-logo">
+                <div class="brand-info">
+                    <span class="brand-text">Promised Land Secondary School</span>
+                    <span class="brand-tagline">Education for a Bright Future</span>
+                </div>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="dropdown">
+                    <a href="#programs">Programs</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" onclick="showPrograms()">Academic Programs</a></li>
+                        <li><a href="#" onclick="schoolWebsite.showApplicationModal()">Apply Now</a></li>
+                    </ul>
+                </li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-background" id="heroBackground" style="background-image: url('../images/image.campus.jpg')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Welcome to <span class="gradient-text">Promised Land Secondary School</span></h1>
+                <p>"Education for a Bright Future" - Empowering young minds </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="schoolWebsite.showLearnMoreModal()">Learn More</button>
+                    <button class="btn-secondary" onclick="schoolWebsite.showApplicationModal()">Apply Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About <span class="gradient-text">Our School</span></h2>
+                    <p>Education For Bright Future</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-image">
+                            <img src="../images/img..jpg" alt="School Campus">
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>To provide quality secondary education that prepares students for higher learning and meaningful careers while fostering character development and community service.</p>
+                        <h3>Our Vision</h3>
+                        <p>To be the leading secondary school in South Sudan, known for academic excellence, character formation, and community impact.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>500+</h4>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>25+</h4>
+                            <p>Teachers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>9</h4>
+                            <p>Years of Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="programs-section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2><a href="#programs" style="text-decoration: none; color: inherit;">Academic <span class="gradient-text">Programs</span></a></h2>
+                    <p>Comprehensive education for all students</p>
+                </div>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <img src="../images/Science Lab.jpg" alt="Science Lab">
+                        <h3>Sciences</h3>
+                        <p>Biology, Chemistry, Physics, and Mathematics</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Library.jpg" alt="Library">
+                        <h3>Arts</h3>
+                        <p>History, Geography, Accounting, Commerce, Literature in English</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Computer Lab.jpg" alt="Computer Lab">
+                        <h3>Technical</h3>
+                        <p>Computer Studies and Practical Skills</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Core Subjects.jpg" alt="Core Subjects">
+                        <h3>Core Subjects</h3>
+                        <p>Mathematics, CRE, English, Citizenship</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Agriculture.jpg" alt="Agriculture">
+                        <h3>Agriculture</h3>
+                        <p>Practical farming, crop production, and sustainable agriculture practices</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Business Studies.jpg" alt="Business Studies">
+                        <h3>Business Studies</h3>
+                        <p>Entrepreneurship and business management skills</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Languages.jpg" alt="Languages">
+                        <h3>Languages</h3>
+                        <p>English</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Arts & Crafts.jpg" alt="Arts & Crafts">
+                        <h3>Arts & Crafts</h3>
+                        <p>Creative arts, music, and traditional crafts</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Physical Education.jpg" alt="Physical Education">
+                        <h3>Physical Education</h3>
+                        <p>Sports, fitness, and health education</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="../images/Life Skills.jpg" alt="Life Skills">
+                        <h3>Life Skills</h3>
+                        <p>Personal development and social skills</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Latest <span class="gradient-text">News</span></h2>
+                    <p>Stay updated with school activities and achievements</p>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <img src="../images/Students Registration.jpg" alt="Students Registration">
+                        <h3>New Academic Year 2025</h3>
+                        <p>Registration is now open for the new academic year. Join us for quality education.</p>
+                        <a href="https://www.facebook.com/share/v/1B6TGqsx3C/" target="_blank" class="video-link">📹 Watch Registration Video</a>
+                        <span class="news-date">January 2025</span>
+                    </article>
+                    <article class="news-card">
+                        <img src="../images/Science Fair.jpg" alt="Science Fair">
+                        <h3>Science Fair Success</h3>
+                        <p>Our students excelled in the regional science fair, winning multiple awards.</p>
+                        <span class="news-date">June 2025</span>
+                    </article>
+                    <article class="news-card">
+                        <img src="../images/Sports Achievement.jpg" alt="Sports Achievement">
+                        <h3>Sports Excellence</h3>
+                        <p>Our athletics team brought home championship trophies from the inter-school competition.</p>
+                        <span class="news-date">May 2025</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="founder-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our <span class="gradient-text">Founder</span></h2>
+                    <p>Visionary leadership transforming education in South Sudan</p>
+                </div>
+                <div class="founder-content">
+                    <div class="founder-image">
+                        <img src="../images/image....jpg" alt="Jok Abraham Thon">
+                    </div>
+                    <div class="founder-text">
+                        <h3>Jok Abraham Thon, MPS – Founder & Director</h3>
+                        <p>Jok Abraham Thon, a visionary educator and peacebuilding leader from South Sudan, founded Promised Land Secondary School in 2016, building the first classrooms with his own hands to bring hope and education to conflict-affected youth in Juba. Under his leadership, the school has grown from 280 students in 2016 to over 1,500 learners today, achieving top results in national exams and graduating more than 1,460 students.</p>
+                        <div class="founder-more" id="founderMore" style="display: none;">
+                            <p>A passionate peacebuilder, Jok is the creator of the "Changing Minds from Bullets to Books" initiative. His inclusive leadership fosters unity and dialogue among students from diverse ethnic backgrounds. He is also a strong advocate for girls' education, community peace outreach, and digital literacy.</p>
+                            <p>Jok holds a Bachelor of Economics from the University of Juba and a Bachelor of Biblical Studies & Community Development from Nation to Nation Christian University. He was selected as a 2018 Mandela Washington Fellow in Civic Leadership at the University of Delaware.</p>
+                            <p>Currently, Jok is completing a Master's in Entrepreneurship, Innovation & Leadership (MPS) at UMBC, where he is the university's first Peaceworker Global Fellow. He also serves as the African Union Youth Charter Advocate for South Sudan.</p>
+                        </div>
+                        <button class="read-more-btn" onclick="toggleFounderText()">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="activities-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Student <span class="gradient-text">Activities</span></h2>
+                    <p>Developing well-rounded students through diverse extracurricular programs</p>
+                </div>
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <img src="../images/image.debate.jpg" alt="Debates">
+                        <h4>Debates</h4>
+                        <p>Developing critical thinking and public speaking skills</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/image.journalism.jpg" alt="Journalism">
+                        <h4>Journalism</h4>
+                        <p>School newspaper and media literacy programs</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Basketball.jpg" alt="Basketball">
+                        <h4>Basketball</h4>
+                        <p>Competitive basketball teams and training</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/image.football.jpg" alt="Football">
+                        <h4>Football</h4>
+                        <p>Inter-school football competitions and leagues</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Geography tours.jpg" alt="Geography Tours">
+                        <h4>Geography Tours</h4>
+                        <p>Educational field trips and geographical exploration</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Poultry Rearing.jpg" alt="Poultry Rearing">
+                        <h4>Poultry Rearing</h4>
+                        <p>Practical agriculture and entrepreneurship skills</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Drama Club.jpg" alt="Drama Club">
+                        <h4>Drama Club</h4>
+                        <p>Theater performances and creative expression</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Music Band.jpg" alt="Music Band">
+                        <h4>Music Band</h4>
+                        <p>Musical instruments and choir performances</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Science Club.jpg" alt="Science Club">
+                        <h4>Science Club</h4>
+                        <p>Experiments and scientific research projects</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Environmental Club.jpg" alt="Environmental Club">
+                        <h4>Environmental Club</h4>
+                        <p>Conservation and environmental awareness programs</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Chess Club.jpg" alt="Chess Club">
+                        <h4>Chess Club</h4>
+                        <p>Strategic thinking and chess competitions</p>
+                    </div>
+                    <div class="activity-card">
+                        <img src="../images/Community Service.jpg" alt="Community Service">
+                        <h4>Community Service</h4>
+                        <p>Volunteer work and community outreach programs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><a href="#gallery" style="text-decoration: none; color: inherit;">School <span class="gradient-text">Gallery</span></a></h2>
+                    <p>Glimpses of life at Promised Land Secondary School</p>
+                </div>
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="campus">Campus</button>
+                    <button class="filter-btn" data-filter="students">Students</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="activities">Activities</button>
+                </div>
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item" data-category="campus">
+                        <img src="../images/image.campus.jpg" alt="School Building">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">Main Building</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="students">
+                        <img src="../images/Students Learning.jpg" alt="Students Learning">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">Learning Together</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="../images/School Event.jpg" alt="School Event">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">School Events</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="activities">
+                        <img src="../images/image.football.jpg" alt="Sports Activity">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">Sports Day</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="campus">
+                        <img src="../images/Classroom.jpg" alt="Classroom">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">Modern Classrooms</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="activities">
+                        <img src="../images/Biodiversity Farm.jpg" alt="Farm Project">
+                        <div class="gallery-overlay">
+                            <span class="gallery-title">Biodiversity Farm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Join Our <span style="color: white;">Community</span>?</h2>
+                    <p>Take the first step towards your child's bright future at Promised Land Secondary School</p>
+                    <div class="cta-buttons">
+                        <button class="cta-primary" onclick="schoolWebsite.showApplicationModal()">
+                            <span>📝 Apply Now</span>
+                        </button>
+                        <button class="cta-secondary" onclick="schoolWebsite.showPaymentModal()">
+                            <span>💳 Pay School Fees</span>
+                        </button>
+                        <button class="cta-tertiary" onclick="scrollToSection('contact')">
+                            <span>📞 Contact Us</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get in <span class="gradient-text">Touch</span></h2>
+                    <p>We're here to help you start your educational journey</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">📍</div>
+                                <h4>Visit Us</h4>
+                                <p>Nimule Highway, Juba, South Sudan</p>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">📞</div>
+                                <h4>Call Us</h4>
+                                <p>+211 980 363 156</p>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">✉️</div>
+                                <h4>Email Us</h4>
+                                <p class="email-text">promisedlandschool@gmail.com</p>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">🌐</div>
+                                <h4>Follow Us</h4>
+                                <p><a href="https://www.facebook.com/promisedlandsec.school" target="_blank">Facebook</a></p>
+                                <p><a href="https://www.linkedin.com/company/promised-land-secondary-school/" target="_blank">LinkedIn</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a Message</h3>
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <input type="tel" placeholder="Phone Number">
+                        <select required>
+                            <option value="">Select Inquiry Type</option>
+                            <option value="enrollment">Student Enrollment</option>
+                            <option value="programs">Academic Programs</option>
+                            <option value="partnership">Partnership Opportunities</option>
+                            <option value="donation">Donation/Support</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Learn More Modal -->
+    <div id="learnMoreModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="schoolWebsite.closeLearnMoreModal()">&times;</span>
+            <h2>About Promised Land Secondary School</h2>
+            <div class="modal-text">
+                <p>Promised Land Secondary School is more than just a place of learning — it is a powerful symbol of hope, unity, and transformation in South Sudan. Founded in 2016 by visionary educator Jok Abraham Thon, the school began with just a handful of students and hand-built classrooms near an IDP camp in Juba. It was born from a simple but bold mission: to give every child — no matter their background, ethnicity, or gender — the chance to receive quality education in a safe and inspiring environment.</p>
+                
+                <p>Since then, Promised Land has grown into one of South Sudan's most respected academic institutions, educating over 1,500 students annually in both primary and secondary levels. We are proud to have graduated more than 1,460 students, many of whom have gone on to excel in higher education both locally and abroad.</p>
+                
+                <p>In 2019, Promised Land made national headlines when our student ranked #1 in the entire country, and a female student also emerged as the top-performing girl nationwide — a historic achievement that reflects our deep commitment to both academic excellence and girls' empowerment. These achievements are not just milestones — they are a clear sign of what is possible when dedication, discipline, and opportunity come together.</p>
+                
+                <p>At Promised Land, we go beyond the classroom. Our values are rooted in peacebuilding, unity, and leadership. Through initiatives like "Changing Minds from Bullets to Books," we are building a generation that rejects violence and embraces education as the most powerful tool for change. We emphasize digital literacy, gender equality, moral values, and community service — preparing students not just to pass exams, but to lead and uplift their communities.</p>
+                
+                <p>We believe in the power of education to rebuild our nation and inspire a better tomorrow. With every lesson taught, every life touched, and every leader raised — we are building a promised land of hope and opportunity.</p>
+                
+                <p><strong>Join us on this journey. Together, we can shape South Sudan's future — one student at a time.</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Promised Land Secondary School</h4>
+                <p>"Education for a Bright Future"</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#news">News & Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 Nimule Highway, Juba, South Sudan</p>
+                    <p>📧 promisedlandschool@gmail.com</p>
+                    <p>📞 +211 980 363 156</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/promisedlandsec.school" target="_blank" class="social-link">
+                            📘 Facebook
+                        </a>
+                        <a href="https://www.linkedin.com/company/promised-land-secondary-school/" target="_blank" class="social-link">
+                            💼 LinkedIn
+                        </a>
+                    </div>
+                    <div class="newsletter">
+                        <h5>Stay Updated</h5>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Your email">
+                            <button>Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Promised Land Secondary School. All rights reserved.</p>
+                <p>Education For Bright a Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
